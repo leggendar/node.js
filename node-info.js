@@ -6,4 +6,4 @@ console.log('Directory corrente:', process.cwd());
 console.log('Tempo di esecuzione (secondi):', process.uptime());
 console.log('memoria consumata:', process.memoryUsage());
 console.log('tempo di utilizzo:', process.cpuUsage()); 
-console.log('id del processo:', process.pid()); 
+console.log('id del processo:', process.pid); 
